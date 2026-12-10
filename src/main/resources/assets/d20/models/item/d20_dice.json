@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "d20:item/d20_face_20",
+    "particle": "d20:item/d20_face_20",
+    "down": "d20:item/d20_face_1",
+    "up": "d20:item/d20_face_20",
+    "north": "d20:item/d20_face_4",
+    "south": "d20:item/d20_face_7",
+    "west": "d20:item/d20_face_10",
+    "east": "d20:item/d20_face_17"
+  },
+  "gui_light": "front",
+  "elements": [
+    {
+      "from": [1, 1, 1],
+      "to": [15, 15, 15],
+      "faces": {
+        "down": { "uv": [0, 0, 16, 16], "texture": "#down" },
+        "up": { "uv": [0, 0, 16, 16], "texture": "#up" },
+        "north": { "uv": [0, 0, 16, 16], "texture": "#north" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#south" },
+        "west": { "uv": [0, 0, 16, 16], "texture": "#west" },
+        "east": { "uv": [0, 0, 16, 16], "texture": "#east" }
+      }
+    }
+  ]
+}

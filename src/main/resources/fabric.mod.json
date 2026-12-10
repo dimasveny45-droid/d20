@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "d20",
+  "version": "${version}",
+  "name": "D20 Chaos",
+  "description": "Физический кубик D20 с бросками и спасбросками.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.d20chaos.D20"
+    ],
+    "client": [
+      "com.d20chaos.client.D20Client"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.169.0"
+  }
+}
